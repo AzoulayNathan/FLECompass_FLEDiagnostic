@@ -1,0 +1,59 @@
+# FLE Compass
+
+Outil pédagogique FLE pour professeurs et tuteurs : diagnostic multi-répondants, scoring, synthèse et rapports adaptés à chaque apprenant.
+
+**NA Studio** — Nathan Azoulay
+
+## Stack
+
+- React + Vite + Tailwind CSS
+- Supabase (Auth + PostgreSQL)
+- shadcn/ui
+
+## Setup
+
+1. Clone le repo et installe les dépendances :
+
+```bash
+npm install
+```
+
+2. Crée un projet [Supabase](https://supabase.com) et exécute la migration :
+
+```bash
+# Dans le SQL Editor Supabase, exécute :
+supabase/migrations/001_initial_schema.sql
+```
+
+3. Copie `.env.example` vers `.env.local` et renseigne tes clés :
+
+```
+VITE_SUPABASE_URL=https://your-project.supabase.co
+VITE_SUPABASE_ANON_KEY=your-anon-key
+```
+
+4. Lance l'app :
+
+```bash
+npm run dev
+```
+
+## Scripts
+
+| Commande | Description |
+|----------|-------------|
+| `npm run dev` | Serveur de développement |
+| `npm run build` | Build production |
+| `npm run preview` | Prévisualiser le build |
+
+## Fonctionnalités
+
+- Création de sessions diagnostiques (express, standard, complet)
+- Liens partagés pour apprenants et parents (sans compte)
+- Observation professeur et génération de synthèse pédagogique
+- Rapports professeur, parent et apprenant
+- Export PDF
+
+## Licence
+
+Projet open source — NA Studio portfolio.
